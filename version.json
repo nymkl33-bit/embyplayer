@@ -1,1 +1,1 @@
-{"version": "0.3.3", "versionCode": 11, "apk": "EmbyPlayer.apk.b64", "notes": "深挖 MPV 打不开：Surface 就绪才 loadfile、修请求头转义和原生日志过滤、vo 三档兜底 gpu-next/gpu/mediacodec；长按顶栏内核按钮可自测 MPV。"}
+{"version": "0.3.4", "versionCode": 12, "apk": "EmbyPlayer.apk.b64", "notes": "MPV 彻查：修原生日志级别过滤（mpv level 是 10/20/30/40，旧版按 1-4 全挡）、照上游最小序列初始化（vo 在 attach 后设、其余选项加载成功后设）、loadfile 最简式+加载后 seek、长按内核按钮先本地文件后 https 两段自测。"}
