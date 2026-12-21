@@ -1,1 +1,1 @@
-{"version": "0.3.2", "versionCode": 10, "apk": "EmbyPlayer.apk.b64", "notes": "修 MPV 打不开地址：给 MPV 补 CA 证书，杜比/HDR 集 MPV 内核可正常播放；MPV 原生日志进设置页日志。"}
+{"version": "0.3.3", "versionCode": 11, "apk": "EmbyPlayer.apk.b64", "notes": "深挖 MPV 打不开：Surface 就绪才 loadfile、修请求头转义和原生日志过滤、vo 三档兜底 gpu-next/gpu/mediacodec；长按顶栏内核按钮可自测 MPV。"}
