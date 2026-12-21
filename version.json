@@ -1,1 +1,1 @@
-{"version": "0.2.4", "versionCode": 7, "apk": "EmbyPlayer.apk.b64", "notes": "修亮度手势乱跳不跟手：方向锁定、总位移线性映射、平滑插值，退出恢复亮度；音量手势同修。字幕和控制层换思源黑体 Medium。"}
+{"version": "0.3.0", "versionCode": 8, "apk": "EmbyPlayer.apk.b64", "notes": "加 MPV 内核：HDR/杜比默认走 MPV，SDR 走 EXO；播放器顶栏可切内核，设置里可改默认策略。包变大到约 18 MB。"}
