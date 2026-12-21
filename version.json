@@ -1,1 +1,1 @@
-{"version": "0.3.0", "versionCode": 8, "apk": "EmbyPlayer.apk.b64", "notes": "加 MPV 内核：HDR/杜比默认走 MPV，SDR 走 EXO；播放器顶栏可切内核，设置里可改默认策略。包变大到约 18 MB。"}
+{"version": "0.3.1", "versionCode": 9, "apk": "EmbyPlayer.apk.b64", "notes": "修内核自动判定：杜比视界片源现在正确自动走 MPV（之前误判走 EXO）。"}
