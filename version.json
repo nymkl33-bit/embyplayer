@@ -1,1 +1,1 @@
-{"version": "0.2.2", "versionCode": 5, "apk": "EmbyPlayer.apk.b64", "notes": "去掉糊成一团的粗描边，改纯白字加柔和阴影；播放窗口切 HDR 色彩模式修画面发黄不通透；设置加画面色彩开关（自动/杜比视界/HDR10）。"}
+{"version": "0.2.3", "versionCode": 6, "apk": "EmbyPlayer.apk.b64", "notes": "修 HDR 片字幕和控制层文字发灰：文字改超白 HDR 亮度渲染，窗口抬高 SDR 白点；设置加字幕亮度（标准/亮/最亮，默认亮）。"}
