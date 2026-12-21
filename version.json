@@ -1,1 +1,1 @@
-{"version":"0.2.1","versionCode":4,"apk":"EmbyPlayer.apk.b64","notes":"字幕贴底、纯白描边；顶栏底栏文字加描边和渐隐底，HDR 下不再发灰；加在线更新。"}
+{"version": "0.2.2", "versionCode": 5, "apk": "EmbyPlayer.apk.b64", "notes": "去掉糊成一团的粗描边，改纯白字加柔和阴影；播放窗口切 HDR 色彩模式修画面发黄不通透；设置加画面色彩开关（自动/杜比视界/HDR10）。"}
