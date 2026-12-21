@@ -1,1 +1,1 @@
-{"version": "0.3.4", "versionCode": 12, "apk": "EmbyPlayer.apk.b64", "notes": "MPV 彻查：修原生日志级别过滤（mpv level 是 10/20/30/40，旧版按 1-4 全挡）、照上游最小序列初始化（vo 在 attach 后设、其余选项加载成功后设）、loadfile 最简式+加载后 seek、长按内核按钮先本地文件后 https 两段自测。"}
+{"version": "0.3.5", "versionCode": 13, "apk": "EmbyPlayer.apk.b64", "notes": "MPV 本机代理：libmpv 的 mbedtls 与 drivemby/115 TLS 握手不兼容（-0x6600），MPV 改连 127.0.0.1 本机代理，代理用系统 TLS 带授权头和 Range 转发、跟随重定向、流式不缓存；外挂字幕同走代理。vo 降档链去掉不存在的 mediacodec 档（gpu-next→gpu），ytdl=no 关噪音。"}
