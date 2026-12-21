@@ -1,1 +1,1 @@
-{"version": "0.3.5", "versionCode": 13, "apk": "EmbyPlayer.apk.b64", "notes": "MPV 本机代理：libmpv 的 mbedtls 与 drivemby/115 TLS 握手不兼容（-0x6600），MPV 改连 127.0.0.1 本机代理，代理用系统 TLS 带授权头和 Range 转发、跟随重定向、流式不缓存；外挂字幕同走代理。vo 降档链去掉不存在的 mediacodec 档（gpu-next→gpu），ytdl=no 关噪音。"}
+{"version": "0.3.6", "versionCode": 14, "apk": "EmbyPlayer.apk.b64", "notes": "MPV 杜比发绿修复：mediacodec-copy 丢 DV 元数据（gamma 误认 bt.1886），自动档 DV 改软解、HDR10 硬解，设置新增「MPV 解码」自动/硬解/软解。音轨跳过 AV3A 不支持轨，自动落 eac3/aac，菜单标不支持。已加载后退出 Surface 销毁不再误判地址失败切 EXO。"}
